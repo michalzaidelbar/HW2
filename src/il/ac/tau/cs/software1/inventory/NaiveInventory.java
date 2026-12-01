@@ -28,7 +28,7 @@ public class NaiveInventory implements Inventory {
 			collectibles = newCollectibles;
 		}
 		else {
-			collectibles[storedItems] = collectible;
+			collectibles[storedItems - 1] = collectible;
 		}
 	}
 
