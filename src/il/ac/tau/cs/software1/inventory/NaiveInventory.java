@@ -7,8 +7,8 @@ public class NaiveInventory implements Inventory {
 
 	private static final int INITIAL_CAPACITY = 100;
 
-	Collectible[] collectibles;
-	int storedItems;
+	private Collectible[] collectibles;
+	private int storedItems;
 
 	public NaiveInventory() {
 		collectibles = new Collectible[INITIAL_CAPACITY];
